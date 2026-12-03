@@ -9,6 +9,8 @@
 .hero .social-icon-links{flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .hero .social-icon-links a{width:44px;height:44px;color:var(--hero-blue)}
 .hero .social-icon-links a:hover,.hero .social-icon-links a:focus-visible{color:var(--hero-coral)}
+/* Usuario de redes debajo de los íconos, como etiqueta del grupo. */
+.hero .social-icon-links+.hero-signature{margin:-14px 0 36px}
 .language-note{font-size:13px;line-height:1.5;color:var(--muted)}
 .signature-project-copy p.language-note{font-size:13px;line-height:1.5;margin-top:12px}
 .book-title-translation{font-style:italic}
